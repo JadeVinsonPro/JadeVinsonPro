@@ -43,6 +43,6 @@ Added the `Sunday 30 July 2023`
 
 Last update on Wed Dec 16 2026
 
-**Only 16 days remaining before 2027 ⏱ !!** 
+**Only 15 days remaining before 2027 ⏱ !!** 
 
 🤖 This README.md is updated with [object Object]️
